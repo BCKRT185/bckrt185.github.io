@@ -1,4 +1,4 @@
-# app-ads.txt für Car2Check – Car2Check
+# app-ads.txt für Car2Check
 #
 # Diese Datei muss auf der Website liegen, die im Play-Store-Eintrag als Website des Entwicklers steht,
 # und zwar direkt im Hauptverzeichnis: https://<deine-domain>/app-ads.txt
