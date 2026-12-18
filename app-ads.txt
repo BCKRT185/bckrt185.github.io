@@ -1,4 +1,4 @@
-# app-ads.txt für Car2Check – VORLAGE
+# app-ads.txt für Car2Check – Car2Check
 #
 # Diese Datei muss auf der Website liegen, die im Play-Store-Eintrag als Website des Entwicklers steht,
 # und zwar direkt im Hauptverzeichnis: https://<deine-domain>/app-ads.txt
@@ -8,4 +8,4 @@
 # Die Zeilen mit # können bleiben. Danach in AdMob unter „Apps“ → „app-ads.txt“ prüfen lassen;
 # das kann bis zu 24 Stunden dauern.
 
-# google.com, [PUBLISHER-ID], DIRECT, f08c47fec0942fa0
+google.com, pub-4088097775855443, DIRECT, f08c47fec0942fa0
